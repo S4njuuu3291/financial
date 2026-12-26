@@ -1,0 +1,11 @@
+membuat aplikasi sederhana tanpa UI ai slop (harus cantik jikalau perlu website ini)
+- database dengan atirbut dan skema yang diperlukan
+- ui dashboard sederhana (dashboard view dan read dan mungkin kadang edit)
+- pakai database sederhana saja misal sqlite atau apapun
+- sistem ini intinya mencatat total uang saat ini, masing masing pengeluaran, per bulan, per hari, dan dicatat sampai level detik timestamp pengeluaran/pemasukannya
+- perhatikan bug, edge cases, flow logical make sense. misal ketika bulan kelar, sisa sebelumnya dibawa ke bulan berikutnya, dsb. intinya begitu lah
+- UI cantik dan tidak generik AI slop.
+- bisa nambah, hapus ,update semua nya (saldo/duit,pemasukan, pengluaran)
+- ada dashboard sebagai utama nya yang cukup cantik dan sederhana
+- gk perlu login login, stack webnya sederhana saja backend python biasa (fastapi dan sejenisnya), frontend yang paling sederhana saja tapi gk usah html,css,js, vanilla. 
+- walau interaktif, saya paling nanti paling sering sebenarnya langsung ngasih struk, pengeluaran, dan langsung nyuruh anda saja ngis ngisi/update/crud ke database nya buat data datanya. capek juga klik klik. mungkin bisa jadi pertimbangan. 

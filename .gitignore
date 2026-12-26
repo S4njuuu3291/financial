@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.venv/
+data/
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+artifacts/
+*.log
+
+# Database files
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
